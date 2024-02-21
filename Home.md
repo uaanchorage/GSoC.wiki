@@ -1,4 +1,5 @@
 Dear All, 
+
 We warmly welcome you to Alaska in our first Google Summer of Code. We hope you will find your experience working with us rewarding.
 
 We are looking forward to working with you.
